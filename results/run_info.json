@@ -1,0 +1,6 @@
+{
+  "runs": 5,
+  "power": "mains power",
+  "gpu_spread_percent": 29.1,
+  "cpu_spread_percent": 54.4
+}
